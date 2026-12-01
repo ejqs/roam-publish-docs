@@ -72,7 +72,7 @@ published show their status only; only they or the graph's owner can change them
 You can also do all of this from the command palette: type "Roam Publish".
 
 **Status in Roam.** A published page shows three icons after its title: its status, its stats and its settings. The
-status icon is a globe, an eye crossed out when the page is unlisted, or a lock when it's encrypted. It's green when the page is up to date, and orange with a dot
+status icon is a globe, a link when the page is unlisted, or a lock when it's encrypted. It's green when the page is up to date, and orange with a dot
 when it changed since you last published it. Each icon opens a pop-up about that page: its status, views, upvotes
 and readers' countries, and the same actions as the menu. A block published on its own gets a ring on its bullet, and blocks
 edited since their page was last published get a bar beside them. Nothing is written to your graph to show these.
@@ -80,12 +80,16 @@ Set **Status in Roam** to **Titles only** or **Off** to show less.
 
 **Settings in Roam.** The settings icon changes the page's settings on roam.pub: its visibility, byline, view count
 and PDF download. **Edit…** next to each of its collections does the same there, or takes it out of the collection.
-A collection's owner can change the collection's own settings from there too (**Collection settings…**). Access, passwords and members stay
-on roam.pub.
+A collection's owner can change the collection's own settings from there too (**Collection settings…**). **Pin link…**
+records where you've shared the page's link, one per line; until you unpin it, roam.pub refuses anything that would
+break it there, such as unpublishing the page or moving it to Password. **Edit places…** and **Unpin** change it later.
+Access, passwords and members stay on roam.pub.
 
 **Dashboard.** The globe in Roam's top bar, or **Roam Publish: Open dashboard** in the command palette, shows your
 views per day, upvotes, readers' countries, most read pages, what changed since you published it, and your
-collections, for the last 7 or 30 days or all time. A graph member sees only the pages they published.
+collections, for the last 7 or 30 days or all time. A graph member sees only the pages they published. Type in its
+search box to find your published pages and blocks by title; click one to go there in Roam, or **Open** for the
+published page.
 
 **Keeping up to date.** When roam.pub changes in a way that needs a newer Roam Publish, the extension says so once and
 tells you where to update it (Settings → Roam Depot → Installed extensions), instead of failing with a confusing
